@@ -21,7 +21,8 @@ To connect the Shopify Partner API, you will need to get your Organization Id an
 - **Manage apps**
 - **Manage themes** (*optional)
 
-_Note: The Shopify Partner API only allows **read** access to financial, app and theme data.
+_Note: The Shopify Partner API only allows **read** access to financial, app and theme data._
+
 7. Click **Save**
 8. Copy the provided **Access token**
 
