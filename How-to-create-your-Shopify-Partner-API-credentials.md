@@ -12,16 +12,16 @@ To connect the Shopify Partner API, you will need to get your Organization Id an
 ### API Access Token
 
 1. Login to your Shopify Partner Dashboard: https://partners.shopify.com/
-2. Click on "Settings" in the menu
-3. In the section "Partner API clients" click on "Manage Partner API clients"
-4. Click on "Create API client"
+2. Click on **Settings** in the menu
+3. In the section **Partner API clients** click on **Manage Partner API clients**
+4. Click on **Create API client**
 5. Give it a name, this is just for your own reference. Example: `PartnerMetrics`
 6. Enable permissions for:
 - View financials
 - Manage apps
 - Manage themes (if you have themes published in the Shopify theme store)
-7. Click "Save"
-8. Copy the provided "Access token"
+7. Click **Save**
+8. Copy the provided **Access token**
 
 ![CleanShot 2023-09-13 at 15 41 23](https://github.com/forsbergplustwo/partner-metrics/assets/1411883/f2cca865-d655-4ba2-ba8e-130c1cb37965)
 
@@ -29,9 +29,9 @@ To connect the Shopify Partner API, you will need to get your Organization Id an
 ### Adding your credentials to PartnerMetrics
 
 1. Login to your PartnerMetrics account: https://partnermetrics.io
-2. Click "Partner API credentials" in the menu
-3. Add your Organization Id and the Access token
-4. Click Save
+2. Click **Partner API credentials** in the menu
+3. Add your **Organization Id** and your **Access token**
+4. Click **Save**
 
 ![CleanShot 2023-09-13 at 15 53 08](https://github.com/forsbergplustwo/partner-metrics/assets/1411883/5e7db59a-0880-4c22-ae97-cc96a70d8025)
 
