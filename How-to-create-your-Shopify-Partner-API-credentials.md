@@ -33,9 +33,7 @@ To connect the Shopify Partner API, you will need to get your Organization Id an
 3. Add your Organization Id and the Access token
 4. Click Save
 
-![CleanShot 2023-09-13 at 15 53 08](https://github.com/forsbergplustwo/partner-metrics/assets/1411883/69ad3af9-1947-44af-ab43-41f24bbb14e2)
-
-
+![CleanShot 2023-09-13 at 15 53 08](https://github.com/forsbergplustwo/partner-metrics/assets/1411883/5e7db59a-0880-4c22-ae97-cc96a70d8025)
 
 
 Once done, PartnerMetrics will automatically import any new payments from Shopify on a daily basis.
