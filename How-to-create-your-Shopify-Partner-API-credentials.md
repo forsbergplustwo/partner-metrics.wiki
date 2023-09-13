@@ -17,9 +17,11 @@ To connect the Shopify Partner API, you will need to get your Organization Id an
 4. Click on **Create API client**
 5. Give it a name, this is just for your own reference. Example: `PartnerMetrics`
 6. Enable permissions for:
-- View financials
-- Manage apps
-- Manage themes (if you have themes published in the Shopify theme store)
+- **View financials**
+- **Manage apps**
+- **Manage themes** (*optional)
+
+_Note: The Shopify Partner API only allows **read** access to financial, app and theme data.
 7. Click **Save**
 8. Copy the provided **Access token**
 
